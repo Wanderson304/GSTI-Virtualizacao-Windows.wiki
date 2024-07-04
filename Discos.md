@@ -5,6 +5,7 @@
 
 [Gerenciamento de Discos - Hyper-v Server 2012 R2](https://www.youtube.com/watch?v=6dJSfzMEBQ0) <br>
 [Hyper-V Aula 07 (Discos virtuais no Hyper-V)](https://www.youtube.com/watch?v=7VDdbJCHGvA) <br>
+[Criando máquinas virtuais com discos diferenciais](https://www.youtube.com/watch?v=xOuAWEI1asE&list=PLSOs_miy8mI33agRThfiaFVxhbirqGI2w&index=61) - [[TOP]]<br>
 
 **Outros**
 
