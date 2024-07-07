@@ -8,6 +8,7 @@
 [Como configurar Internet no Hyper-V](https://www.youtube.com/watch?v=e7d-ozeS5z0) <br>
 [Hyper-V Aula 05 (Redes no Hyper-v)](https://www.youtube.com/watch?v=WXokd4uhu3A) <br>
 [Hyper-v -Virtual Switch - Comutadores Virtuais](https://www.youtube.com/watch?v=8ZwsViNLFRM) <br>
+[NIC Teaming](https://www.udemy.com/course/curso-hyper-v-windows-server-2019-hyper-v-server/learn/lecture/15152976#overview) <br>
 
 **Outros**
 
