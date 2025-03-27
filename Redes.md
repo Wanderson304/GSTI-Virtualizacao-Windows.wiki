@@ -2,6 +2,7 @@
 
 [Doc Redes](https://learn.microsoft.com/pt-br/windows-server/virtualization/hyper-v-virtual-switch/hyper-v-virtual-switch) <br>
 
+[Instalando o Hyper-V e configurando a rede no Windows 10](https://www.youtube.com/watch?v=_DPpY5YsWzo&t=602s) <br>
 [Instalando o Hyper-V e configurando a rede no Windows 10](https://www.youtube.com/watch?v=_DPpY5YsWzo) - OK<br>
 [Cinfigurando Adaptadores de Rede no Hyper-V](https://www.youtube.com/watch?v=G_qQMD8E6aY) - OK<br>
 [Videocast Hyper-v redes Virtuais (ao Vivo)](https://www.youtube.com/watch?v=ccFjHrvxmAE) - OK<br>
