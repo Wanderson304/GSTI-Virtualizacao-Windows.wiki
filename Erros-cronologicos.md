@@ -8,3 +8,6 @@ Opção 01 <br>
 
 Opção 02 <br>
 [Virtual machine could not be started because the hypervisor is not running.](https://www.partitionwizard.com/partitionmagic/hypervisor-is-not-running.html) <br>
+
+Opção 03 <br>
+[Virtual machine could not be started because the hypervisor is not running.](https://helpdesk.kaseya.com/hc/en-gb/articles/4407526646161-Error-Virtual-Machine-could-not-be-started-because-the-hypervisor-is-not-running) <br>
